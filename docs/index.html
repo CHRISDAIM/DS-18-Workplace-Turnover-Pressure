@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><style>body{background:#f4f8fb;color:#183041;margin:3rem auto;max-width:55rem;padding:0 1rem;font:16px system-ui}h1{font-size:2.4rem} details{background:#fff;border:1px solid #bbcbd8;border-radius:.5rem;padding:1rem;margin:.8rem 0}pre{white-space:pre-wrap;overflow-wrap:anywhere}summary{cursor:pointer;font-weight:bold}a{color:#0d5a83}</style><title>Workplace turnover pressure monitor</title><main><p>CHRISDAIM · APPLIED DATA SCIENCE</p><h1>Workplace turnover pressure monitor</h1><p>Slide to explore a stipulated national change, not an estimated intervention effect.</p>
+<label for="scenario">Assumed change (%)</label>
+<input id="scenario" type="range" min="-30" max="30" value="0" oninput="document.getElementById('scenario-result').textContent=(Number(this.dataset.base)*(1+Number(this.value)/100)).toFixed(1)+'k quits ('+this.value+'%)'">
+<output id="scenario-result"></output><script>const s=document.getElementById('scenario');s.dataset.base=3300.0;s.oninput();</script><p><a href="results.json">Download evaluation JSON</a></p><details open><summary>Series</summary><pre>&quot;BLS JOLTS total nonfarm quits in thousands, monthly seasonally adjusted&quot;</pre></details><details open><summary>Test Range</summary><pre>[
+  &quot;2010-01-01&quot;,
+  &quot;2026-10-01&quot;
+]</pre></details><details open><summary>Rolling Test Months</summary><pre>202</pre></details><details open><summary>Mae Thousands</summary><pre>{
+  &quot;persistence&quot;: 105.06930693069307,
+  &quot;seasonal_naive&quot;: 304.4257425742574,
+  &quot;ridge&quot;: 112.07316278273507
+}</pre></details><details open><summary>Best Historical Method</summary><pre>&quot;persistence&quot;</pre></details><details open><summary>Scenario Reference Month</summary><pre>&quot;2026-10-01&quot;</pre></details><details open><summary>Scenario Reference Quits Thousands</summary><pre>3300.0</pre></details><details open><summary>Scenarios</summary><pre>[
+  {
+    &quot;assumed_quit_pressure_change_pct&quot;: -15,
+    &quot;scenario_national_quits_thousands&quot;: 2805.0
+  },
+  {
+    &quot;assumed_quit_pressure_change_pct&quot;: -5,
+    &quot;scenario_national_quits_thousands&quot;: 3135.0
+  },
+  {
+    &quot;assumed_quit_pressure_change_pct&quot;: 0,
+    &quot;scenario_national_quits_thousands&quot;: 3300.0
+  },
+  {
+    &quot;assumed_quit_pressure_change_pct&quot;: 5,
+    &quot;scenario_national_quits_thousands&quot;: 3465.0
+  },
+  {
+    &quot;assumed_quit_pressure_change_pct&quot;: 15,
+    &quot;scenario_national_quits_thousands&quot;: 3795.0
+  }
+]</pre></details><details open><summary>Limitations</summary><pre>&quot;Monthly revised national series; pseudo-out-of-sample based on observation months, not original release vintages. National quits do not measure individual attrition or burnout. No overtime, compensation, tenure, or team evidence; do not use for individual employment actions.&quot;</pre></details></main></html>

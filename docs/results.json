@@ -1,0 +1,46 @@
+{
+  "series": "BLS JOLTS total nonfarm quits in thousands, monthly seasonally adjusted",
+  "test_range": [
+    "2010-01-01",
+    "2026-10-01"
+  ],
+  "rolling_test_months": 202,
+  "mae_thousands": {
+    "persistence": 105.06930693069307,
+    "seasonal_naive": 304.4257425742574,
+    "ridge": 112.07316278273507
+  },
+  "best_historical_method": "persistence",
+  "scenario_reference_month": "2026-10-01",
+  "scenario_reference_quits_thousands": 3300.0,
+  "scenarios": [
+    {
+      "assumed_quit_pressure_change_pct": -15,
+      "scenario_national_quits_thousands": 2805.0
+    },
+    {
+      "assumed_quit_pressure_change_pct": -5,
+      "scenario_national_quits_thousands": 3135.0
+    },
+    {
+      "assumed_quit_pressure_change_pct": 0,
+      "scenario_national_quits_thousands": 3300.0
+    },
+    {
+      "assumed_quit_pressure_change_pct": 5,
+      "scenario_national_quits_thousands": 3465.0
+    },
+    {
+      "assumed_quit_pressure_change_pct": 15,
+      "scenario_national_quits_thousands": 3795.0
+    }
+  ],
+  "limitations": "Monthly revised national series; pseudo-out-of-sample based on observation months, not original release vintages. National quits do not measure individual attrition or burnout. No overtime, compensation, tenure, or team evidence; do not use for individual employment actions.",
+  "provenance": {
+    "quits.csv": {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSQUL",
+      "sha256": "9bc47bf4eb70a177b7aaba819ad21b68db0598c2a4ba4e666f91acdadb83a468",
+      "bytes": 5000
+    }
+  }
+}
